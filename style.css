@@ -9,6 +9,11 @@ body {
     display: flex;
     flex-direction: column;
     background-color: rgb(102, 102, 102);
+    background: url(images/thuanjapan-mount-fuji-8010752.jpg) no-repeat center center fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll; 
+    background-origin: content-box;
 }
 
 .header {
@@ -21,6 +26,7 @@ body {
 .logo {
     font-weight: 900;
     font-size: 22px;
+    color: rgba(255, 255, 255, 0.8);
 }
 
 .header-links {
@@ -30,6 +36,7 @@ body {
     padding: 0;
     margin: 0;
     gap: 32px;
+    color: rgb(255, 255, 255);
 }
 
 a {
@@ -40,12 +47,12 @@ a {
 
 .header-content {
     display: flex;
+    box-sizing: border-box;
     height: 400px;
-    align-items: center;
     text-align: center;
-    justify-content: center;
     margin-right: auto;
     margin-left: 12%;
+    padding-top: 80px;
 }
 
 .hero-text {
@@ -59,6 +66,7 @@ a {
     font-weight: 600;
     font-size: 22px;
     margin-bottom: -20px;
+    color: rgba(255, 255, 255, 0.85);
 }
 
 .ht2 {
@@ -72,4 +80,105 @@ a {
 .hero-link {
     font-size: 24px;
     font-weight: 900;
+}
+
+.content {
+    display: flex;
+    flex: 1;
+}
+
+.curiosity-section {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 48px;
+    gap: 48px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border: 1px solid #eee;
+    box-shadow: 2px 4px 16px rgba(0,0,0,.06);
+    border-radius: 16px;
+    padding: 0px;
+    width: 300px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+}
+
+.c1 {
+    background: url(images/ogamiichiro3-senbon-torii-6389421.jpg) no-repeat center center fixed;
+    background-repeat: no-repeat;
+    background-attachment: scroll; 
+    background-origin: content-box;
+    background-size: cover;
+}
+
+.c2 {
+    background: url(images/sofi5t-japan-4141578_1920\ 09.57.37.jpg) no-repeat center center fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll; 
+    background-origin: content-box;
+    background-size: cover;
+}
+
+.c3 {
+    background: url(images/stocksnap-sea-2566597_1920.jpg) no-repeat center center fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll; 
+    background-origin: content-box;
+    background-size: cover;
+}
+
+.c4 {
+    background: url(images/gpoulsen-kimono-6683245-edit.jpg) no-repeat center center fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll; 
+    background-origin: content-box;
+    background-size: cover;
+}
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    color: white;
+    padding: 16px;
+    margin-top: auto;
+}
+
+.hero-text-curiosity {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.sub-text-curiosity {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.partners-section {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    width: 500px;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 40px;
+    box-sizing: border-box;
+    padding: 40px;
+}
+
+.partner-card {
+    width: 400px;
+    height: 300px;
+    background-color: white;
+    border: 1px solid #eee;
+    box-shadow: 2px 4px 16px rgba(0,0,0,.06);
 }
