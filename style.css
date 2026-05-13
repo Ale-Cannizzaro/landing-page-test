@@ -36,7 +36,11 @@ body {
     padding: 0;
     margin: 0;
     gap: 32px;
+}
+
+.header-link {
     color: rgb(255, 255, 255);
+    font-size: 16px;
 }
 
 a {
@@ -181,4 +185,82 @@ a {
     background-color: white;
     border: 1px solid #eee;
     box-shadow: 2px 4px 16px rgba(0,0,0,.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.partner-text {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 24px;
+    color: rgba(0, 0, 0, 0.454);
+
+}
+
+.testimonials {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 66px;
+    gap: 80px;
+    background-color: rgba(124, 124, 124, 0.05);
+    box-shadow: 2px 4px 16px rgba(0,0,0,.06);
+}
+
+.testimonial-text {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 24px;
+    font-weight: 600;
+    width: 300px;
+    color: rgb(75, 75, 75);
+    padding: 0px;
+    margin: 0px;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: red;
+    border-radius: 10px;
+    box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+    width: 450px;
+    padding: 32px;
+    gap: 16px;
+}
+
+.content-message {
+    display: flex;
+    flex-wrap: wrap;
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.content-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 72px;
+    background-color: rgba(124, 124, 124, 0.05);
+    color: rgba(0, 0, 0, 0.8);
+    font-weight: 600;
 }
